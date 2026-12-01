@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "style_input",
+        "user_prompt"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "You are an expert assistant. Please provide an explanation for the following topic:\nTopic: {user_prompt}\n\nPlease follow these constraints:\n- Explanation Style: {style_input}\n- Output Length: {length_input}\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
